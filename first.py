@@ -1,9 +1,8 @@
+def get_dimensions():
+    """Return width and height."""
+    width = 500
+    height = 300
+    return width, height
 
-def make_pizza(*toppings):
-    """Print the list of toppings requested."""
-    print("Making a pizza with the following toppings:")
-    for topping in toppings:
-        print(f"- {topping}")
-
-make_pizza("pepperoni")
-make_pizza("mushrooms", "green peppers", "extra cheese")
+dimensions = get_dimensions()  # dimensions is a tuple (500, 300)
+width, height = get_dimensions()  # Unpacking the tuple
